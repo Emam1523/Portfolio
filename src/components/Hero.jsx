@@ -75,7 +75,7 @@ const Hero = () => {
           <div className="relative">
             <div className="w-fit h-44 sm:h-72 md:h-80 bg-gradient-to-br from-blue-400 via-[#7ae2ff] to-purple-500 rounded-2xl p-1 rotate-2 hover:rotate-0 transition-transform duration-700 shadow-2xl shadow-blue-500/20">
               <img
-                src="/assets/profile.png"
+                src="/assets/profile.jpeg"
                 alt="Emam Hassan"
                 className="w-full h-full object-contain rounded-xl"
               />
